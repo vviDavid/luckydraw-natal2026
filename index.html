@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="theme-color"
+      content="#123c32"
+    />
+    <meta
+      name="description"
+      content="A festive lucky draw for your Christmas celebration."
+    />
+    <title>Lucky Draw Natal IBBI 2026</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar" aria-label="Event branding">
+        <div class="logo-group">
+          <div class="logo-slot" role="img" aria-label="First logo placeholder">
+            <img class="logo-image" src="./images/Logo IBBI.png" alt="Logo IBBI">
+          </div>
+          <div class="logo-slot" role="img" aria-label="Second logo placeholder">
+            <img class="logo-image" src="./images/Logo PMK.png" alt="Logo PMK">
+          </div>
+        </div>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> PERAYAAN NATAL UNIVERSITAS IBBI 2026 <span aria-hidden="true">✦</span></p>
+        <h1 id="page-title">Living Faith, <span>Burning Love</span></h1>
+        <p class="intro-copy">Iman yang hidup, kasih yang berkobar.</p>
+      </section>
+
+      <section class="draw-card" aria-label="Lucky draw">
+        <div class="draw-stage">
+          <div class="stage-decoration stage-decoration-left" aria-hidden="true">✦</div>
+          <div class="stage-decoration stage-decoration-right" aria-hidden="true">✧</div>
+          <p class="stage-label">SEMOGA BERUNTUNG!</p>
+          <div class="number-results" id="number-results" aria-live="polite" aria-atomic="true">
+            <span class="number-ball is-placeholder">---</span>
+          </div>
+        </div>
+
+        <div class="draw-controls">
+          <div class="draw-button-group" role="group" aria-label="Choose how many numbers to draw">
+            <button class="draw-button" data-draw-count="1" type="button" aria-label="Draw 1 number">Draw 1</button>
+            <button class="draw-button" data-draw-count="2" type="button" aria-label="Draw 2 numbers">Draw 2</button>
+            <button class="draw-button" data-draw-count="3" type="button" aria-label="Draw 3 numbers">Draw 3</button>
+            <button class="draw-button" data-draw-count="4" type="button" aria-label="Draw 4 numbers">Draw 4</button>
+            <button class="draw-button" data-draw-count="5" type="button" aria-label="Draw 5 numbers">Draw 5</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="details-grid history-wrap" aria-label="Draw history">
+        <div class="panel winners-panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Drawn numbers</h2>
+            </div>
+          </div>
+          <div class="number-history-grid" id="draw-history" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        <span aria-hidden="true">❄</span>
+        <span>PMK IBBI © 2026</span>
+        <span aria-hidden="true">❄</span>
+      </footer>
+    </main>
+  </body>
+</html>
